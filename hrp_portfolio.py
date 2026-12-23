@@ -1,7 +1,7 @@
 """
-Hierarchical risk parity (HRP), built from scratch and tested out of sample.
+Hierarchical risk parity (HRP), implemented and tested out of sample.
 
-Downloads 10 years of daily prices for 36 US stocks, checks a from-scratch HRP
+Downloads 10 years of daily prices for 36 US stocks, checks this HRP
 against PyPortfolioOpt, draws the clustering charts, then runs a monthly
 walk-forward backtest of HRP against three simpler strategies, after trading costs.
 

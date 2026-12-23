@@ -1,8 +1,8 @@
-# Hierarchical Risk Parity, from scratch
+# Hierarchical Risk Parity
 
 Ten stocks that all move together are really one bet. **Hierarchical risk parity (HRP)**, introduced by Marcos López de Prado (2016), groups stocks by how they move, then splits risk between the groups instead of between individual stocks.
 
-This project implements HRP from scratch in Python, checks it against [PyPortfolioOpt](https://github.com/robertmartin8/PyPortfolioOpt), and tests whether it actually beats simpler portfolios **out of sample, after trading costs**, using 36 US stocks over 2016–2026.
+This project implements HRP in Python, checks it against [PyPortfolioOpt](https://github.com/robertmartin8/PyPortfolioOpt), and tests whether it actually beats simpler portfolios **out of sample, after trading costs**, using 36 US stocks over 2016–2026.
 
 **Short answer:** HRP lowered volatility by about 12% and clearly beat classic minimum-variance optimisation. But putting the same amount in every stock delivered higher risk-adjusted returns. Simple inverse-volatility weighting matched HRP's risk reduction without needing the clustering.
 
@@ -96,7 +96,7 @@ pip install -r requirements.txt
 python hrp_portfolio.py
 ```
 
-The script downloads prices from Yahoo Finance, checks the from-scratch HRP against PyPortfolioOpt, saves the charts to `figures/` and the tables to `results/`, and prints the results. Prices update daily, so a rerun will give slightly different numbers from the ones above, which come from a run on 23 December 2026.
+The script downloads prices from Yahoo Finance, checks this HRP implementation against PyPortfolioOpt, saves the charts to `figures/` and the tables to `results/`, and prints the results. Prices update daily, so a rerun will give slightly different numbers from the ones above, which come from a run on 23 December 2026.
 
 ## References
 
@@ -104,5 +104,9 @@ The script downloads prices from Yahoo Finance, checks the from-scratch HRP agai
 - Martin, R. A. (2021). *PyPortfolioOpt: portfolio optimization in Python.* Journal of Open Source Software, 6(61), 3066.
 
 ---
+
+## License
+
+[MIT](LICENSE)
 
 *For learning, not investment advice.*
