@@ -1,0 +1,7 @@
+PyPortfolioOpt>=1.5
+yfinance>=0.2
+pandas>=2.0
+numpy
+matplotlib
+seaborn
+scipy<1.17  # PyPortfolioOpt breaks on SciPy 1.17
